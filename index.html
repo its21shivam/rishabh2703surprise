@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Rishab! 🎂</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <!-- Mystery Box Section -->
+    <div id="surprise-overlay" class="overlay">
+        <div class="mystery-container">
+            <h2 class="mystery-title">A special surprise for you...</h2>
+            <div id="gift-box" class="gift-box">
+                <img src="assets/images/gift.png" alt="A mystery gift box" id="gift-img">
+                <div class="glow"></div>
+            </div>
+            <p class="click-hint">Tap the box to unlock</p>
+        </div>
+    </div>
+
+    <!-- Main Content (Hidden initially) -->
+    <main id="main-content" class="hidden">
+        <section class="hero">
+            <div class="hero-bg" style="background-image: url('assets/images/hero_bg.jpg');"></div>
+            <div class="hero-content">
+                <h1 class="shimmer">Happy Birthday <span class="highlight">Rishab</span></h1>
+                <p class="subtitle">Wishing you a day as brilliant as you are!</p>
+                <div class="scroll-indicator">
+                    <span>Keep scrolling...</span>
+                    <div class="arrow"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="memories">
+            <h2 class="section-title">Memory Lane</h2>
+            <div class="photo-grid">
+
+                <div class='photo-card' style='--rotation: 1deg'>
+                    <img src='assets/images/gallery/m10.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 5deg'>
+                    <img src='assets/images/gallery/m11.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -4deg'>
+                    <img src='assets/images/gallery/m12.png' alt='Memory'>
+                </div>
+
+                <div class='photo-card' style='--rotation: 4deg'>
+                    <img src='assets/images/gallery/m14.png' alt='Memory'>
+                </div>
+
+                <div class='photo-card' style='--rotation: 2deg'>
+                    <img src='assets/images/gallery/m16.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 0deg'>
+                    <img src='assets/images/gallery/m17.jpg' alt='Memory'>
+                </div>
+
+                <div class='photo-card' style='--rotation: -2deg'>
+                    <img src='assets/images/gallery/m19.jpg' alt='Memory'>
+                </div>
+
+
+                <div class='photo-card' style='--rotation: -5deg'>
+                    <img src='assets/images/gallery/m21.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 5deg'>
+                    <img src='assets/images/gallery/m22.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -4deg'>
+                    <img src='assets/images/gallery/m23.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 1deg'>
+                    <img src='assets/images/gallery/m24.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 3deg'>
+                    <img src='assets/images/gallery/m25.jpg' alt='Memory'>
+                </div>
+
+                <div class='photo-card' style='--rotation: 5deg'>
+                    <img src='assets/images/gallery/m27.jpg' alt='Memory'>
+                </div>
+
+                <div class='photo-card' style='--rotation: 2deg'>
+                    <img src='assets/images/gallery/m29.jpg' alt='Memory'>
+                </div>
+
+                <div class='photo-card' style='--rotation: 1deg'>
+                    <img src='assets/images/gallery/m30.jpg' alt='Memory'>
+                </div>
+
+                <div class='photo-card' style='--rotation: 4deg'>
+                    <img src='assets/images/gallery/m32.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 2deg'>
+                    <img src='assets/images/gallery/m33.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -4deg'>
+                    <img src='assets/images/gallery/m34.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -2deg'>
+                    <img src='assets/images/gallery/m35.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -5deg'>
+                    <img src='assets/images/gallery/m36.jpg' alt='Memory'>
+                </div>
+
+                <div class='photo-card' style='--rotation: 3deg'>
+                    <img src='assets/images/gallery/m38.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -2deg'>
+                    <img src='assets/images/gallery/m39.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 4deg'>
+                    <img src='assets/images/gallery/m4.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 5deg'>
+                    <img src='assets/images/gallery/m40.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 0deg'>
+                    <img src='assets/images/gallery/m5.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 0deg'>
+                    <img src='assets/images/gallery/m6.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -2deg'>
+                    <img src='assets/images/gallery/m7.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -1deg'>
+                    <img src='assets/images/gallery/m8.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 1deg'>
+                    <img src='assets/images/gallery/m9.png' alt='Memory'>
+                </div>
+            </div>
+        </section>
+
+        <section class="message">
+            <div class="glass-card">
+                <h2 class="section-title">A Message for You</h2>
+                <div id="letter-content" class="letter-text">
+                    <p>Happy Birthday, Bhai. In this world full of temporary people, you’re my permanent one. We’ve
+                        faced situations that could’ve changed everything, but instead they made our bond stronger.
+                        You’ve been my strength when I felt weak, my peace when my mind was heavy, and my biggest
+                        supporter when I doubted myself. I don’t need a hundred friends when I have one Bhai like you.
+                        No matter where life takes us, no distance, no situation can ever change what we share. I’m
+                        proud of you, I’m grateful for you, and I’ll always stand beside you — silently, strongly,
+                        forever.</p>
+
+                    <p>Happy Birthday, Bhai. You’re not just my best friend, you’re my brother in every sense. Life has
+                        changed so much, but one thing that never changed is us. You’ve stood by me in my worst moments
+                        and celebrated my best ones like they were your own. I don’t say this often, but I’m really
+                        lucky to have you. No matter where life takes us, I know our bond will always stay strong. Stay
+                        happy, stay blessed, and keep shining the way you always do.</p>
+
+                    <p>We don’t need to post daily pictures or prove anything to anyone — our bond speaks for itself.
+                        Loyalty, respect, and real support — that’s what we built. No matter where life takes us, just
+                        remember, I’m always one call away. Ride together, shine together.</p>
+
+                    <p>Thank you for tolerating my mood swings, my nonsense, and my overthinking. Life would honestly be
+                        boring without our stupid jokes and random plans. We may act mature outside, but we both know
+                        we’re still the same idiots inside. Love you so much!</p>
+
+                    <p class="signature">Forever your brother,</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="interactive">
+            <div class="cake-display">
+                <img src="assets/images/cake_replacement.jpg" alt="A Special Memory" class="floating-cake">
+                <button id="blow-candles" class="btn-premium">A Special Birthday Memory! 🎉</button>
+            </div>
+        </section>
+
+        <footer>
+            <p>Made with ❤️ for Rishab's Birthday</p>
+        </footer>
+    </main>
+
+    <div id="youtube-player" style="display:none">
+        <iframe id="video" width="0" height="0"
+            src="https://www.youtube.com/embed/vzKLRYrB0Ck?enablejsapi=1&start=50&autoplay=0&controls=0&loop=1&playlist=vzKLRYrB0Ck"
+            frameborder="0" allow="autoplay"></iframe>
+    </div>
+
+    <div class="music-control">
+        <button id="music-toggle" class="music-btn">🔇</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

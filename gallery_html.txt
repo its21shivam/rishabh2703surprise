@@ -1,0 +1,121 @@
+                <div class='photo-card' style='--rotation: 4deg'>
+                    <img src='assets/images/gallery/m1.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 1deg'>
+                    <img src='assets/images/gallery/m10.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 5deg'>
+                    <img src='assets/images/gallery/m11.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -4deg'>
+                    <img src='assets/images/gallery/m12.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -1deg'>
+                    <img src='assets/images/gallery/m13.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 4deg'>
+                    <img src='assets/images/gallery/m14.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 3deg'>
+                    <img src='assets/images/gallery/m15.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 2deg'>
+                    <img src='assets/images/gallery/m16.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 0deg'>
+                    <img src='assets/images/gallery/m17.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 5deg'>
+                    <img src='assets/images/gallery/m18.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -2deg'>
+                    <img src='assets/images/gallery/m19.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 4deg'>
+                    <img src='assets/images/gallery/m2.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -3deg'>
+                    <img src='assets/images/gallery/m20.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -5deg'>
+                    <img src='assets/images/gallery/m21.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 5deg'>
+                    <img src='assets/images/gallery/m22.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -4deg'>
+                    <img src='assets/images/gallery/m23.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 1deg'>
+                    <img src='assets/images/gallery/m24.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 3deg'>
+                    <img src='assets/images/gallery/m25.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 3deg'>
+                    <img src='assets/images/gallery/m26.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 5deg'>
+                    <img src='assets/images/gallery/m27.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 0deg'>
+                    <img src='assets/images/gallery/m28.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 2deg'>
+                    <img src='assets/images/gallery/m29.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -1deg'>
+                    <img src='assets/images/gallery/m3.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 1deg'>
+                    <img src='assets/images/gallery/m30.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 1deg'>
+                    <img src='assets/images/gallery/m31.webp' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 4deg'>
+                    <img src='assets/images/gallery/m32.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 2deg'>
+                    <img src='assets/images/gallery/m33.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -4deg'>
+                    <img src='assets/images/gallery/m34.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -2deg'>
+                    <img src='assets/images/gallery/m35.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -5deg'>
+                    <img src='assets/images/gallery/m36.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -3deg'>
+                    <img src='assets/images/gallery/m37.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 3deg'>
+                    <img src='assets/images/gallery/m38.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -2deg'>
+                    <img src='assets/images/gallery/m39.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 4deg'>
+                    <img src='assets/images/gallery/m4.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 5deg'>
+                    <img src='assets/images/gallery/m40.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 0deg'>
+                    <img src='assets/images/gallery/m5.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 0deg'>
+                    <img src='assets/images/gallery/m6.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -2deg'>
+                    <img src='assets/images/gallery/m7.jpg' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: -1deg'>
+                    <img src='assets/images/gallery/m8.png' alt='Memory'>
+                </div>
+                <div class='photo-card' style='--rotation: 1deg'>
+                    <img src='assets/images/gallery/m9.png' alt='Memory'>
+                </div>
+
